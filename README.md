@@ -1,4 +1,4 @@
-# ZOOPOCALUYPSE
+# ZOOPOCALYPSE
 
 ### Description
 
